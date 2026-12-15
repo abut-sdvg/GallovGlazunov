@@ -169,11 +169,35 @@ h2 {
 /* ADAPTIVE */
 
 @media (max-width: 700px) {
+    .contacts-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
 
+    .contact-info {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-action {
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
     .header-container {
         flex-direction: column;
         gap: 20px;
         
+    }
+        .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-item {
+        height: 350px;
     }
 
     
@@ -276,4 +300,100 @@ h2 {
 
 .staff-card p {
     color: #8b6f5c;
+}
+/* GALLERY */
+
+.gallery {
+    padding: 100px 0;
+    background-color: #e9dfd5;
+    text-align: center;
+}
+
+.gallery-description {
+    margin-bottom: 45px;
+    color: #5f5751;
+    font-size: 17px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.gallery-item {
+    height: 300px;
+    overflow: hidden;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.05);
+}
+/* CONTACTS */
+
+.contacts {
+    padding: 100px 0;
+    background-color: #faf8f5;
+    text-align: center;
+}
+
+.contacts-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    margin-top: 50px;
+    text-align: left;
+}
+
+.contact-info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+}
+
+.contact-item h3 {
+    margin-bottom: 10px;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.contact-item p {
+    color: #5f5751;
+    line-height: 1.6;
+}
+
+.contact-action {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px;
+    background-color: #e9dfd5;
+}
+
+.contact-action p {
+    margin-bottom: 25px;
+    font-size: 24px;
+    line-height: 1.4;
+}
+/* FOOTER */
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer-logo {
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 3px;
 }

@@ -19,6 +19,7 @@
             <nav class="navigation">
                 <a href="#about">О нас</a>
                 <a href="#services">Услуги</a>
+                <a href="#gallery">Работы</a>
                 <a href="#contacts">Контакты</a>
             </nav>
 
@@ -148,7 +149,8 @@
 
     </div>
 
-    <section class="staff">
+ ```html
+<section class="staff">
 
     <div class="container">
 
@@ -160,11 +162,11 @@
 
             <div class="staff-card">
 
-                <div class="staff-photo">
-                    АННА
+                <div class="gallery-item">
+                    <img src="images/master1.jpg" alt="Мастер Анна">
                 </div>
 
-                <h3>Анна</h3>
+                <h3>Сергий</h3>
 
                 <p>Стилист</p>
 
@@ -173,8 +175,8 @@
 
             <div class="staff-card">
 
-                <div class="staff-photo">
-                    МАРИЯ
+                <div class="gallery-item">
+                    <img src="images/master2.jpg" alt="Мастер Мария">
                 </div>
 
                 <h3>Мария</h3>
@@ -186,8 +188,8 @@
 
             <div class="staff-card">
 
-                <div class="staff-photo">
-                    ЕЛЕНА
+                <div class="gallery-item">
+                    <img src="images/master3.jpg" alt="Мастер Елена">
                 </div>
 
                 <h3>Елена</h3>
@@ -201,33 +203,131 @@
     </div>
 
 </section>
+
+
+<section class="gallery" id="gallery">
+
+    <div class="container">
+
+        <p class="section-label">ПОРТФОЛИО</p>
+
+        <h2>Наши работы</h2>
+
+        <p class="gallery-description">
+            Примеры образов, созданных нашими мастерами.
+        </p>
+
+        <div class="gallery-grid">
+
+            <div class="gallery-item">
+                <img src="images/hair-1.jpg" alt="Работа мастера">
+            </div>
+
+            <div class="gallery-item">
+                <img src="images/hair-2.jpg" alt="Работа мастера">
+            </div>
+
+            <div class="gallery-item">
+                <img src="images/hair-3.jpg" alt="Работа мастера">
+            </div>
+
+            <div class="gallery-item">
+                <img src="images/hair-4.jpg" alt="Работа мастера">
+            </div>
+
+            <div class="gallery-item">
+                <img src="images/hair-5.jpg" alt="Работа мастера">
+            </div>
+
+            <div class="gallery-item">
+                <img src="images/hair-6.jpg" alt="Работа мастера">
+            </div>
+
+        </div>
+
+    </div>
+
 </section>
-        <section class="placeholder" id="contacts">
 
-            <div class="container">
 
-                <h2>Контакты</h2>
+<section class="contacts" id="contacts">
 
-                <p>
-                    Скоро здесь появится контактная информация.
-                </p>
+    <div class="container">
+
+        <p class="section-label">КОНТАКТЫ</p>
+
+        <h2>Будем рады вас видеть</h2>
+
+        <div class="contacts-content">
+
+            <div class="contact-info">
+
+                <div class="contact-item">
+                    <h3>Адрес</h3>
+                    <p>Россия, Йошкар-Ола</p>
+                </div>
+
+                <div class="contact-item">
+                    <h3>Телефон</h3>
+                    <p>+7(963)157-27-30</p>
+                </div>
+
+                <div class="contact-item">
+                    <h3>Email</h3>
+                    <p>hello@lavanda.ru</p>
+                </div>
+
+                <div class="contact-item">
+                    <h3>Время работы</h3>
+                    <p>
+                        Пн–Пт: 09:00–20:00<br>
+                        Сб–Вс: 10:00–18:00
+                    </p>
+                </div>
 
             </div>
 
-        </section>
+
+            <div class="contact-action">
+
+                <p>
+                    Хотите изменить свой образ?
+                </p>
+
+                <a href="+7(963)157-27-30" class="button">
+                    Позвонить нам
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
 
     </main>
 
 
-    <footer class="footer">
+<footer class="footer">
 
-        <div class="container">
+    <div class="container footer-container">
 
-            <p>© 2026 LAVANDA</p>
-
+        <div class="footer-logo">
+            LAVANDA
         </div>
 
-    </footer>
+        <p>
+            Парикмахерская в Йошкар-Ола
+        </p>
+
+        <p>
+            © 2026 LAVANDA
+        </p>
+
+    </div>
+
+</footer>
 
 </body>
 </html>
