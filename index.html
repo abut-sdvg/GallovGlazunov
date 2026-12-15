@@ -21,6 +21,9 @@
                 <a href="#services">Услуги</a>
                 <a href="#gallery">Работы</a>
                 <a href="#contacts">Контакты</a>
+                <button class="login-button" onclick="openModal('authModal')">
+                    Войти
+                </button>
             </nav>
 
         </div>
@@ -47,10 +50,9 @@
                         подчёркиваем вашу индивидуальность
                         и заботимся о каждом клиенте.
                     </p>
-
-                    <a href="#contacts" class="button">
-                        Записаться
-                    </a>
+                        <button class="button" onclick="openModal('bookingModal')">
+                            Записаться
+                        </button>
 
                 </div>
 
@@ -149,7 +151,7 @@
 
     </div>
 
- ```html
+ 
 <section class="staff">
 
     <div class="container">
@@ -329,5 +331,161 @@
 
 </footer>
 
+<!-- BOOKING MODAL -->
+
+<div class="modal" id="bookingModal">
+
+    <div class="modal-content">
+
+        <button class="close-modal"
+                onclick="closeModal('bookingModal')">
+            &times;
+        </button>
+
+        <p class="section-label">LAVANDA</p>
+        <h2>Запись на услугу</h2>
+
+        <form onsubmit="demoSubmit(event, 'booking')">
+
+            <label>Ваше имя</label>
+            <input type="text" placeholder="Введите имя" required>
+
+            <label>Телефон</label>
+            <input type="tel" placeholder="+372 5555 5555" required>
+
+            <label>Выберите услугу</label>
+            <select required>
+                <option value="">Выберите услугу</option>
+                <option>Стрижка — 25 €</option>
+                <option>Окрашивание — 60 €</option>
+                <option>Укладка — 20 €</option>
+                <option>Мужская стрижка — 20 €</option>
+            </select>
+
+            <label>Дата записи</label>
+            <input type="date" required>
+
+            <label>Время</label>
+            <select required>
+                <option value="">Выберите время</option>
+                <option>10:00</option>
+                <option>11:00</option>
+                <option>12:00</option>
+                <option>13:00</option>
+                <option>14:00</option>
+                <option>15:00</option>
+                <option>16:00</option>
+                <option>17:00</option>
+            </select>
+
+            <button type="submit" class="button modal-submit">
+                Подтвердить запись
+            </button>
+
+            <p class="form-message"></p>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+<!-- AUTH MODAL -->
+
+<div class="modal" id="authModal">
+
+    <div class="modal-content">
+
+        <button class="close-modal"
+                onclick="closeModal('authModal')">
+            &times;
+        </button>
+
+        <p class="section-label">LAVANDA</p>
+
+        <h2 id="authTitle">Вход</h2>
+
+        <div class="auth-tabs">
+
+            <button type="button"
+                    class="auth-tab active"
+                    onclick="switchAuth('login')">
+                Вход
+            </button>
+
+            <button type="button"
+                    class="auth-tab"
+                    onclick="switchAuth('register')">
+                Регистрация
+            </button>
+
+        </div>
+
+
+        <!-- LOGIN FORM -->
+
+        <form id="loginForm"
+              onsubmit="demoSubmit(event, 'login')">
+
+            <label>Email</label>
+            <input type="email"
+                   placeholder="Введите email"
+                   required>
+
+            <label>Пароль</label>
+            <input type="password"
+                   placeholder="Введите пароль"
+                   required>
+
+            <button type="submit" class="button modal-submit">
+                Войти
+            </button>
+
+        </form>
+
+
+        <!-- REGISTER FORM -->
+
+        <form id="registerForm"
+              class="hidden"
+              onsubmit="demoSubmit(event, 'register')">
+
+            <label>Ваше имя</label>
+            <input type="text"
+                   placeholder="Введите имя"
+                   required>
+
+            <label>Email</label>
+            <input type="email"
+                   placeholder="Введите email"
+                   required>
+
+            <label>Пароль</label>
+            <input type="password"
+                   placeholder="Придумайте пароль"
+                   minlength="6"
+                   required>
+
+            <label>Повторите пароль</label>
+            <input type="password"
+                   placeholder="Повторите пароль"
+                   minlength="6"
+                   required>
+
+            <button type="submit" class="button modal-submit">
+                Зарегистрироваться
+            </button>
+
+        </form>
+
+        <p class="form-message" id="authMessage"></p>
+
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
 </body>
 </html>
