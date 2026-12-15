@@ -92,10 +92,16 @@ function demoSubmit(event, type) {
 
         const message = event.target.querySelector('.form-message');
 
+        if (!validateBookingDate()) {
+            return;
+        }
+
         message.textContent =
             'Спасибо! Ваша заявка подготовлена.';
 
         event.target.reset();
+
+        setMinimumBookingDate();
 
     } else {
 
@@ -121,6 +127,78 @@ document.addEventListener('keydown', function(event) {
             modal.classList.remove('active');
         });
 
+    }
+
+});
+
+// SET MINIMUM BOOKING DATE TO TODAY
+
+function setMinimumBookingDate() {
+
+    const dateInput = document.getElementById('bookingDate');
+
+    const now = new Date();
+
+    const year = now.getFullYear();
+    const month = String(now.getMonth() + 1).padStart(2, '0');
+    const day = String(now.getDate()).padStart(2, '0');
+
+    const today = `${year}-${month}-${day}`;
+
+    dateInput.min = today;
+}
+
+setMinimumBookingDate();
+
+
+// CHECK BOOKING DATE AND TIME
+
+function validateBookingDate() {
+
+    const dateInput = document.getElementById('bookingDate');
+    const timeInput = document.getElementById('bookingTime');
+
+    const selectedDate = dateInput.value;
+    const selectedTime = timeInput.value;
+
+    if (!selectedDate || !selectedTime) {
+        return false;
+    }
+
+    // Create selected date and time
+
+    const bookingDateTime = new Date(
+        `${selectedDate}T${selectedTime}:00`
+    );
+
+    const currentDateTime = new Date();
+
+    // Check whether booking is in the future
+
+    if (bookingDateTime <= currentDateTime) {
+
+        alert('Нельзя записаться на прошедшее время!');
+
+        return false;
+    }
+
+    return true;
+}
+
+
+// UPDATE BOOKING SUBMISSION
+
+const bookingForm = document.querySelector(
+    '#bookingModal form'
+);
+
+bookingForm.addEventListener('submit', function(event) {
+
+    if (!validateBookingDate()) {
+
+        event.preventDefault();
+
+        return;
     }
 
 });

@@ -293,12 +293,13 @@
             <div class="contact-action">
 
                 <p>
-                    Хотите изменить свой образ?
+                    Хотите изменить свой образ? 
+                    
                 </p>
+                <p>Звоните нам
+                 </p>   
 
-                <a href="+7(963)157-27-30" class="button">
-                    Позвонить нам
-                </a>
+               
 
             </div>
 
@@ -351,31 +352,46 @@
             <input type="text" placeholder="Введите имя" required>
 
             <label>Телефон</label>
-            <input type="tel" placeholder="+372 5555 5555" required>
+
+            <input
+                type="tel"
+                id="bookingPhone"
+                placeholder="+79991234567"
+                pattern="\+7[0-9]{10}"
+                maxlength="12"
+                title="Введите номер в формате +7XXXXXXXXXX"
+                required
+            >
 
             <label>Выберите услугу</label>
             <select required>
                 <option value="">Выберите услугу</option>
-                <option>Стрижка — 25 €</option>
-                <option>Окрашивание — 60 €</option>
-                <option>Укладка — 20 €</option>
-                <option>Мужская стрижка — 20 €</option>
+                <option>Стрижка — 250р.</option>
+                <option>Окрашивание — 600р.</option>
+                <option>Укладка — 2000р.</option>
+                <option>Мужская стрижка — 300р.</option>
             </select>
 
             <label>Дата записи</label>
-            <input type="date" required>
+
+            <input
+                type="date"
+                id="bookingDate"
+                required
+            >
 
             <label>Время</label>
-            <select required>
+
+            <select id="bookingTime" required>
                 <option value="">Выберите время</option>
-                <option>10:00</option>
-                <option>11:00</option>
-                <option>12:00</option>
-                <option>13:00</option>
-                <option>14:00</option>
-                <option>15:00</option>
-                <option>16:00</option>
-                <option>17:00</option>
+                <option value="10:00">10:00</option>
+                <option value="11:00">11:00</option>
+                <option value="12:00">12:00</option>
+                <option value="13:00">13:00</option>
+                <option value="14:00">14:00</option>
+                <option value="15:00">15:00</option>
+                <option value="16:00">16:00</option>
+                <option value="17:00">17:00</option>
             </select>
 
             <button type="submit" class="button modal-submit">
