@@ -359,3 +359,17 @@ h2 {
     font-size: 24px;
     line-height: 1.4;
 }
+/* FOOTER */
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer-logo {
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
